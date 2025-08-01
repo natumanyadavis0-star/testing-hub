@@ -1,0 +1,27 @@
+{
+  "name": "icore-movie-website",
+  "version": "1.0.0",
+  "description": "A movie website named 'icore' featuring various movie categories and a user-friendly navigation bar.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step not defined'",
+    "test": "echo 'No tests defined'"
+  },
+  "keywords": [
+    "movies",
+    "website",
+    "icore"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  },
+  "devDependencies": {},
+  "homepage": "https://yourwebsite.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/icore-movie-website.git"
+  }
+}
